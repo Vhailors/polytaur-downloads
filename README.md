@@ -1,11 +1,12 @@
 # SceneAxi downloads
 
-Files of SceneAxi Engine Desktop, a native scene and game editor for x86-64 Linux. This
-repository holds only the downloads, not the project's source.
+[SceneAxi](https://sceneaxi.raijuna.com) is an interactive engine and library for games and web
+pages. This repository holds the files of its free editor, a native app for x86-64 Linux. It holds
+only the downloads, not the project's source.
 
 The files are on the [releases page](https://github.com/Vhailors/sceneaxi-downloads/releases).
-The [SceneAxi site](https://sceneaxi-umbrella.vercel.app/engine) links to the newest
-files, [`native-editor-0.0.0-21410c6`](https://github.com/Vhailors/sceneaxi-downloads/releases/tag/native-editor-0.0.0-21410c6).
+The [SceneAxi site](https://sceneaxi.raijuna.com/engine) links to the newest
+files, [`native-editor-0.0.0-fbb5634`](https://github.com/Vhailors/sceneaxi-downloads/releases/tag/native-editor-0.0.0-fbb5634).
 The older `desktop-linux` releases are the earlier Electron application.
 
 ## Check and run
