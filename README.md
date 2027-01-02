@@ -4,10 +4,19 @@
 and web pages. This repository holds the files of its free editor, a native app for x86-64 Linux. It holds
 only the downloads, not the project's source.
 
-The files are on the [releases page](https://github.com/Vhailors/polytaur-downloads/releases).
-For the editor on the [Polytaur site](https://sceneaxi.raijuna.com/engine), download
-[`native-editor-0.0.0-45e9389`](https://github.com/Vhailors/polytaur-downloads/releases/tag/native-editor-0.0.0-45e9389).
+Download [`native-editor-0.0.0-45e9389`](https://github.com/Vhailors/polytaur-downloads/releases/tag/native-editor-0.0.0-45e9389),
+the build that the [Polytaur site](https://sceneaxi.raijuna.com/engine) offers.
+The [other releases](https://github.com/Vhailors/polytaur-downloads/releases) are older builds or unsigned test builds.
 The older `desktop-linux` releases are the earlier Electron application.
+
+On Windows or a Mac, use the web editor: <https://sceneaxi.raijuna.com/editor>
+
+The editor does not tell you about a newer build yet. Follow the release feed:
+<https://github.com/Vhailors/polytaur-downloads/releases.atom>
+
+Something does not work? [Open an issue here](https://github.com/Vhailors/polytaur-downloads/issues),
+or use the contact panel on <https://sceneaxi.raijuna.com/engine>.
+Name the file, your Linux version and your graphics card.
 
 ## Check and run
 
